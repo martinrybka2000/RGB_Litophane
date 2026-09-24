@@ -5,12 +5,18 @@
 
 # Welcome to the future of your lamp!
 
-Thank you very much for purchasing my product. I am thrilled it found its way into your hands. I make every effort to ensure each unit is of the highest quality, which is why I designed it from the ground up with future development in mind.
+Thank you very much for purchasing my product. I am thrilled it found its way into your hands. I make every effort to ensure each unit is of the highest quality, which is why I designed it from the ground up with future development in mind. <br>
+For anyone that got here by other means you can check out my lamp here on [Esty](https://www.etsy.com/pl/listing/4532185273/personalizowana-lampka-3d-ze-zdjcia-o)
 
 You can find the user manual at this link:
 [User Manual](https://github.com/martinrybka2000/RGB_Litophane/blob/master/User_manual.pdf)
 
 Sample graphics that work great for engraving can be found in the [Sample graphics folder](https://github.com/martinrybka2000/RGB_Litophane/tree/master/Przyk%C5%82adowe%20grafiki). The best results are achieved with high-contrast images without a background.
+
+### Examples
+<img width="2600" height="2600" alt="2S4A9207_AOk" src="https://github.com/user-attachments/assets/b6946772-8494-413f-a657-b45d8c2335b0" />
+<img width="2600" height="2601" alt="2S4A9206_AOk" src="https://github.com/user-attachments/assets/96290d1c-b42c-4599-ba30-d2aec35dec98" />
+
 
 ### Firmware V2 is coming
 I am currently working on a **new software version (Firmware V2)**. Your lamp has a safe OTA (Over-The-Air) update feature, which means that as soon as I finish my work, you will be able to upload the new features yourself without having to send the device back.
