@@ -45,4 +45,5 @@ A **detailed, step-by-step guide** will soon appear in this section, walking you
 Thank you for being a part of this project! If you have any questions, feel free to follow this repository.
 
 ---
+Firmware for the custom 3-panel multicolor RGB acrylic lamp made by [SharkBeam – Precision UV Laser Engraving](https://www.sharkbeam.pl/en/).
 *Made with passion by a single developer.*
