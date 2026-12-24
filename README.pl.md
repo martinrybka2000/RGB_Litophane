@@ -44,4 +44,4 @@ W tym miejscu wkrótce pojawi się **szczegółowa instrukcja krok po kroku**, k
 Dziękuję, że jesteś częścią tego projektu! Jeśli masz pytania, zapraszam do śledzenia tego repozytorium.
 
 ---
-*Wyprodukowano z pasją przez jednego dewelopera.* [SharkBeam – Precision UV Laser Engraving](https://www.sharkbeam.pl/en/).
+*Wyprodukowano z pasją przez jednego dewelopera.* [SharkBeam – Precision UV Laser Engraving](https://www.sharkbeam.pl).
